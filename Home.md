@@ -19,7 +19,7 @@ Dans un premier temps, nous avons essayé d'installer le CMS via une machine vir
 
 1. Nous avons essayé de contacté l'hébergeur, mais celui-ci ne pouvant rien pour nous, nous avons simplement abandonné cette voix.
 
-2. Nous avons installé le CMS directement sur un machine de nos locaux
+2. Nous avons installé le CMS directement sur une machine de nos locaux
    * La solution n'est pas optimale car la machine n'étant pas dédiée, quelques latences se font ressentir
 
 
