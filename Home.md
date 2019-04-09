@@ -31,7 +31,7 @@ Lorsque nous voulions télécharger une image sur le site, afin de l'associer à
 
 *Solution :*
 
-Il s'agissait d'une erreur dans la barre d'adresse URL qui contenant un double slash. Afin de résoudre le problème, celui-ci à été retiré.
+Il s'agissait d'une erreur dans la barre d'adresse URL qui contenait un double slash. Afin de résoudre le problème, celui-ci à été retiré.
 
 ### Adresse IP de wordpress injoignable depuis une autre machine que l'hôte
 
